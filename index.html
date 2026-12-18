@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/arcline/
-  Source: https://github.com/8bsite/fitness-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arcline — measured training for run, ride, swim, court and strength · Demo by Digital Motion</title>
 <meta name="description" content="Arcline is a performance club with its own lab: test, train and retest across running, cycling, swimming, court sports and strength.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arcline — measured training for run, ride, swim, court and strength">
 <meta property="og:description" content="Arcline is a performance club with its own lab: test, train and retest across running, cycling, swimming, court sports and strength.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/geist/v5/gyByhwUxId8gMEwcGFU.woff2" as="font" type="font/woff2" crossorigin>
@@ -74,10 +67,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #ffffff;
@@ -98,7 +91,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "Geist Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 100.4%; ascent-override: 100.6%; descent-override: 29.9%; line-gap-override: 0%; }
 @font-face { font-family: "Geist Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 104.8%; ascent-override: 96.4%; descent-override: 28.6%; line-gap-override: 0%; }
@@ -129,12 +122,12 @@ sup { font-size: .32em; vertical-align: top; position: relative; top: .35em; let
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-1); font-size: 16px; line-height: 1.55; font-weight: 400; letter-spacing: -0.005em; text-transform: none; font-style: normal; }
 
@@ -218,13 +211,13 @@ sup { font-size: .32em; vertical-align: top; position: relative; top: .35em; let
 .m-field :focus-visible { outline-offset: 0; border-color: var(--color-7); }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 main { overflow-x: clip; }
 .l-sec { position: relative; padding-inline: var(--space-2); margin-top: var(--space-3); }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
 #navigation { position: fixed; inset: 0 0 auto 0; z-index: 50; pointer-events: none; }
 #navigation .nav__bar {
@@ -234,7 +227,7 @@ main { overflow-x: clip; }
   border-radius: var(--radius-1); box-shadow: var(--shadow-1);
   transition: transform .45s cubic-bezier(.6, 0, .2, 1);
 }
-:root #navigation .nav__bar:where(#navigation .nav__bar[data-8b-hidden]) { transform: translateY(calc(-100% - 16px)); }
+:root #navigation .nav__bar:where(#navigation .nav__bar[data-site-hidden]) { transform: translateY(calc(-100% - 16px)); }
 #navigation .nav__logo { font-size: 22px; font-weight: 600; letter-spacing: -0.06em; line-height: 1; }
 #navigation .nav__line { color: var(--color-6); white-space: nowrap; }
 #navigation .nav__links { display: flex; gap: 22px; margin-left: auto; }
@@ -262,7 +255,7 @@ main { overflow-x: clip; }
 }
 @layer base { #navigation :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; }
 #opening .op-s1 { position: sticky; top: 0; height: 100svh; padding: 84px var(--space-2) var(--space-2); }
@@ -330,7 +323,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:method">
+<style data-site-part="section:method">
 @layer sections {
 #method .mt-slide { width: min(100%, 1180px); margin-left: auto; display: grid; grid-template-columns: minmax(240px, 30%) 1fr; min-height: 620px; }
 #method .mt-side { position: relative; overflow: hidden; padding: var(--space-1); display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(165deg, var(--color-8), var(--color-4)); }
@@ -359,7 +352,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:disciplines">
+<style data-site-part="section:disciplines">
 @layer sections {
 #disciplines .ds-slide { padding: var(--space-1); container-type: inline-size; }
 #disciplines .ds-title { display: flex; justify-content: space-between; gap: .3em; padding: 18px 0 clamp(28px, 4vw, 56px); font-size: min(9.6cqw, calc(88cqw / (var(--len) * .34))); }
@@ -400,7 +393,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:coaches">
+<style data-site-part="section:coaches">
 @layer sections {
 #coaches .co-slide { width: min(100%, 1120px); padding: var(--space-1); overflow: hidden; }
 #coaches .co-ring { position: absolute; width: min(620px, 70vw); right: -12%; top: -18%; pointer-events: none; }
@@ -427,7 +420,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:lab">
+<style data-site-part="section:lab">
 @layer sections {
 #lab .lb-slide { width: min(100%, 1180px); margin-left: auto; padding: var(--space-1); display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 32px; align-items: center; }
 #lab .lb-text { display: grid; gap: 22px; align-content: start; justify-items: start; padding: 18px 0; }
@@ -454,7 +447,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:week">
+<style data-site-part="section:week">
 @layer sections {
 #week { padding-inline: 0; }
 #week .wk-stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 48px); padding: 84px 0 var(--space-2); min-height: 100svh; align-content: center; }
@@ -476,7 +469,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:stories">
+<style data-site-part="section:stories">
 @layer sections {
 #stories .st-slide { width: min(100%, 1040px); padding: var(--space-1); display: grid; gap: clamp(36px, 5vw, 72px); }
 #stories .st-label { padding-top: 6px; color: var(--color-6); }
@@ -489,7 +482,7 @@ main { overflow-x: clip; }
 @media (max-width: 860px) { #stories .st-notes { grid-template-columns: 1fr; } }
 }
 </style>
-<style data-8b-part="section:recovery">
+<style data-site-part="section:recovery">
 @layer sections {
 #recovery .rc-slide { padding: var(--space-1); display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: clamp(28px, 4vw, 64px); }
 #recovery .rc-text { display: grid; gap: 28px; align-content: start; padding-top: 18px; }
@@ -513,7 +506,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:membership">
+<style data-site-part="section:membership">
 @layer sections {
 #membership .mb-slide { width: min(100%, 1180px); margin-left: auto; padding: var(--space-1); overflow: hidden; }
 #membership .mb-ring { position: absolute; width: min(560px, 80vw); left: -14%; bottom: -30%; pointer-events: none; }
@@ -539,7 +532,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq .fq-slide { width: min(100%, 1080px); padding: var(--space-1); }
 #faq .fq-head { display: grid; grid-template-columns: 1fr minmax(0, 400px); gap: 20px 48px; align-items: end; padding: 18px 0 clamp(32px, 4vw, 56px); }
@@ -558,7 +551,7 @@ main { overflow-x: clip; }
 @media (max-width: 860px) { #faq .fq-head { grid-template-columns: 1fr; } #faq .fq-body { grid-template-columns: 28px 1fr; gap: 14px; } #faq .fq-ball { width: 26px; margin-left: -13px; } }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact .ct-slide { padding: var(--space-1); }
 #contact .ct-run { position: relative; display: flex; justify-content: flex-end; padding: 18px 0 18px; }
@@ -578,7 +571,7 @@ main { overflow-x: clip; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { padding: var(--space-3) var(--space-2) var(--space-2); }
 #footer .ft-slide { padding: var(--space-1); container-type: inline-size; overflow: hidden; }
@@ -590,28 +583,28 @@ main { overflow-x: clip; }
 @media (max-width: 860px) { #footer .ft-cols { grid-template-columns: 1fr 1fr; } #footer .ft-cols > .m-text { grid-column: 1 / -1; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); }
-[data-8b-motion~="rise"][data-8b-items]:has(> li) > li { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"][data-8b-items]:has(> li).is-in > li { animation-play-state: running; }
-[data-8b-motion~="rise"][data-8b-items]:has(> .mb-plan) > .mb-plan { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"][data-8b-items]:has(> .mb-plan).is-in > .mb-plan { animation-play-state: running; }
-[data-8b-motion~="rise"][data-8b-items]:has(> *) > * { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"][data-8b-items]:has(> *).is-in > * { animation-play-state: running; }
+[data-site-motion~="rise"][data-site-items]:has(> li) > li { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"][data-site-items]:has(> li).is-in > li { animation-play-state: running; }
+[data-site-motion~="rise"][data-site-items]:has(> .mb-plan) > .mb-plan { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"][data-site-items]:has(> .mb-plan).is-in > .mb-plan { animation-play-state: running; }
+[data-site-motion~="rise"][data-site-items]:has(> *) > * { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"][data-site-items]:has(> *).is-in > * { animation-play-state: running; }
 #coaches .co-slide, #membership .mb-slide { overflow-x: clip; overflow-y: clip; }
-[data-8b-motion~="orbit"] { view-timeline: --motion-orbit block; view-timeline-inset: 0; animation-name: motion-orbit-rotate; animation-timeline: --motion-orbit; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
-[data-8b-motion~="orbit"] > circle { animation-name: motion-orbit-circle-strokedashoffset; animation-timeline: --motion-orbit; animation-range: cover calc(5% * var(--i)) cover calc(45% + 5% * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-site-motion~="orbit"] { view-timeline: --motion-orbit block; view-timeline-inset: 0; animation-name: motion-orbit-rotate; animation-timeline: --motion-orbit; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-site-motion~="orbit"] > circle { animation-name: motion-orbit-circle-strokedashoffset; animation-timeline: --motion-orbit; animation-range: cover calc(5% * var(--i)) cover calc(45% + 5% * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
 html { --ease-expo-out: linear(0, 0.0539 0.8%, 0.1048 1.6%, 0.1557 2.5%, 0.2037 3.3%, 0.2515 4.2%, 0.2987 5.1%, 0.343 6.1%, 0.3864 7.1%, 0.429 8.2%, 0.4704 9.3%, 0.5104 10.4%, 0.549 11.6%, 0.5861 12.8%, 0.6214 14.1%, 0.655 15.5%, 0.6879 17%, 0.7187 18.4%, 0.7485 20.1%, 0.7768 21.8%, 0.8035 23.5%, 0.8286 25.4%, 0.8523 27.5%, 0.874 29.6%, 0.8944 32%, 0.9128 34.5%, 0.9295 37.2%, 0.9445 40.2%, 0.9578 43.4%, 0.9693 47%, 0.9791 51.2%, 0.9869 56%, 0.9928 61.9%, 0.997 69.5%, 0.9993 81.7%, 1); }
 /* streak: from the right (data-from="left": from the left), skewed and stretched, relaxing as it lands; once, at 88% */
-[data-8b-motion~="streak"] { transform-origin: 100% 50%; animation-name: motion-streak-move, motion-streak-fade; animation-duration: 1s, 0.35s; animation-timing-function: var(--ease-expo-out), linear; animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="streak"][data-from="left"] { transform-origin: 0% 50%; animation-name: motion-streak-move-left, motion-streak-fade; }
-[data-8b-motion~="streak"].is-in { animation-play-state: running; }
+[data-site-motion~="streak"] { transform-origin: 100% 50%; animation-name: motion-streak-move, motion-streak-fade; animation-duration: 1s, 0.35s; animation-timing-function: var(--ease-expo-out), linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="streak"][data-from="left"] { transform-origin: 0% 50%; animation-name: motion-streak-move-left, motion-streak-fade; }
+[data-site-motion~="streak"].is-in { animation-play-state: running; }
 /* focus: settles from an enlargement (and a blur where the pointer hovers on a wide screen); the photo's own filter is back once it lands */
-[data-8b-motion~="focus"] { animation-name: motion-focus; animation-duration: 1.2s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: backwards; animation-play-state: paused; }
-[data-8b-motion~="focus"].is-in { animation-play-state: running; }
-@media (min-width: 1024px) and (hover: hover) { [data-8b-motion~="focus"] { animation-name: motion-focus-blur; } }
+[data-site-motion~="focus"] { animation-name: motion-focus; animation-duration: 1.2s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: backwards; animation-play-state: paused; }
+[data-site-motion~="focus"].is-in { animation-play-state: running; }
+@media (min-width: 1024px) and (hover: hover) { [data-site-motion~="focus"] { animation-name: motion-focus-blur; } }
 @keyframes motion-streak-move { 0% { transform: translateX(min(22vw, 320px)) skewX(-20deg) scaleX(1.15); } 100% { transform: translateX(0px) skewX(0deg) scaleX(1); } }
 @keyframes motion-streak-move-left { 0% { transform: translateX(max(-22vw, -320px)) skewX(20deg) scaleX(1.15); } 100% { transform: translateX(0px) skewX(0deg) scaleX(1); } }
 @keyframes motion-streak-fade { 0% { opacity: 0; } 100% { opacity: 1; } }
@@ -624,7 +617,7 @@ html { --ease-expo-out: linear(0, 0.0539 0.8%, 0.1048 1.6%, 0.1557 2.5%, 0.2037 
 }
 }
 </style>
-<style data-8b-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
@@ -643,7 +636,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:disciplines" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:disciplines" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --disciplines-deal { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -679,7 +672,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:lab" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:lab" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --lab-back { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -714,7 +707,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:recovery" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:recovery" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
@@ -738,7 +731,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --faq-roll { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -755,7 +748,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --contact-run { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -770,7 +763,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #opening .op-frame { animation: op-frame-in 1s cubic-bezier(.2, .7, .1, 1) backwards; }
@@ -819,7 +812,7 @@ html {
 }
 }
 </style>
-<style data-8b-part="scene:week" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:week" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #week { view-timeline: --week-t block; view-timeline-inset: 0; }
@@ -839,12 +832,12 @@ html {
 </head>
 <body>
 <!-- navigation: top bar: wordmark, a short tagline, section links, Book a test button; phone menu overlay -->
-<header id="navigation" data-8b-section="navigation">
-  <div class="nav__bar" data-8b-bar="hide" data-8b-bar-after="184px">
+<header id="navigation" data-site-section="navigation">
+  <div class="nav__bar" data-site-bar="hide" data-site-bar-after="184px">
     <a class="nav__logo" href="#opening" aria-label="Arcline, back to the top">arcline<sup>®</sup></a>
     <p class="nav__line m-text-4">Measured training for five sports</p>
     <nav aria-label="Main">
-      <ul class="nav__links" data-8b-items>
+      <ul class="nav__links" data-site-items>
         <li><a class="m-link" href="#method">Method</a></li>
         <li><a class="m-link" href="#disciplines">Sports</a></li>
         <li><a class="m-link" href="#lab">Lab</a></li>
@@ -859,7 +852,7 @@ html {
   <div class="menu" id="menu" popover>
     <button class="m-iconbtn menu__close" type="button" popovertarget="menu" popovertargetaction="hide" autofocus><span class="sr-only">Close the menu</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <nav aria-label="Menu">
-      <ul class="menu__links" data-8b-items>
+      <ul class="menu__links" data-site-items>
         <li><a class="m-text-3" href="#method">Method</a></li>
         <li><a class="m-text-3" href="#disciplines">Sports</a></li>
         <li><a class="m-text-3" href="#lab">Lab</a></li>
@@ -874,7 +867,7 @@ html {
 </header>
 <main>
 <!-- opening: two-screen opening: a navy cover slide with a photo and a three-line stepped headline, then a pale manifesto slide (demo: racket photo, "Only forward®") (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="op-s1">
     <div class="op-ground" aria-hidden="true"></div>
     <div class="op-frame">
@@ -911,11 +904,11 @@ html {
   </div>
 </section>
 <!-- method: how it works: three numbered steps beside a big heading with round photos set into its lines (demo: Test, Train, Transfer) (animation: scene:method) -->
-<section id="method" class="l-sec" data-8b-section="method" aria-labelledby="method-title">
+<section id="method" class="l-sec" data-site-section="method" aria-labelledby="method-title">
   <div class="mt-slide m-slide">
     <div class="mt-side">
       <span class="mt-orb m-orb" aria-hidden="true"></span>
-      <ol class="mt-steps" data-8b-items data-8b-fixed="3" data-8b-motion="rise" data-8b-enter="86%">
+      <ol class="mt-steps" data-site-items data-site-fixed="3" data-site-motion="rise" data-site-enter="86%">
         <li><span class="mt-num m-text-4">01</span><h3 class="m-text-6">Test</h3><p class="m-text">Two hours in the lab: threshold, VO₂, gait or stroke on video and your strength ratios.</p></li>
         <li><span class="mt-num m-text-4">02</span><h3 class="m-text-6">Train</h3><p class="m-text">Twelve weeks written from those numbers and adjusted every Sunday by your coach.</p></li>
         <li><span class="mt-num m-text-4">03</span><h3 class="m-text-6">Transfer</h3><p class="m-text">Race-specific blocks, then a retest, so the gain shows up where it counts: on the clock.</p></li>
@@ -936,46 +929,46 @@ html {
 </section>
 
 <!-- disciplines: a three-word line over a collage of tiles, one per activity, plus a link tile (demo: strength, running, cycling, swimming, gait fitting, court sports) (animation: scene:disciplines) -->
-<section id="disciplines" class="l-sec" data-8b-section="disciplines" aria-labelledby="disciplines-title">
+<section id="disciplines" class="l-sec" data-site-section="disciplines" aria-labelledby="disciplines-title">
   <div class="ds-slide m-slide">
-    <h2 class="ds-title m-text-3" id="disciplines-title" style="--len:22" data-8b-motion="streak"><span>Breathe.</span> <span>Move.</span> <span>Repeat.</span></h2>
-    <div class="ds-grid" data-8b-items data-8b-box="disciplines-grid">
-      <figure class="ds-tile ds-tile--lift" data-8b-box="disciplines-tile" style="--disciplines-tilt: -8"><img src="https://images.unsplash.com/photo-1733517301178-312a6f694f2d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZHVtYmJlbGxzJTIwZ3ltfGVufDF8Mnx8fDE3OTEyMzIyMjR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="An athlete bench-pressing a barbell in a dark gym" width="600" height="636" loading="lazy"><figcaption class="m-badge">Strength</figcaption></figure>
-      <div class="ds-tile ds-tile--mark" aria-hidden="true" data-8b-box="disciplines-tile" style="--disciplines-tilt: 5"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></div>
-      <figure class="ds-tile ds-tile--run" data-8b-box="disciplines-tile" style="--disciplines-tilt: -3"><img src="https://images.unsplash.com/photo-1759674861540-afed9f86f94a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8cnVubmVyJTIwbW90aW9uJTIwYmx1cnxlbnwxfDF8fHwxNzkxMjMyMTU5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=520&amp;q=60" alt="Runners in a race, blurred by their speed" width="900" height="1350" loading="lazy"><figcaption class="m-badge">Running</figcaption></figure>
+    <h2 class="ds-title m-text-3" id="disciplines-title" style="--len:22" data-site-motion="streak"><span>Breathe.</span> <span>Move.</span> <span>Repeat.</span></h2>
+    <div class="ds-grid" data-site-items data-site-box="disciplines-grid">
+      <figure class="ds-tile ds-tile--lift" data-site-box="disciplines-tile" style="--disciplines-tilt: -8"><img src="https://images.unsplash.com/photo-1733517301178-312a6f694f2d?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZHVtYmJlbGxzJTIwZ3ltfGVufDF8Mnx8fDE3OTEyMzIyMjR8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="An athlete bench-pressing a barbell in a dark gym" width="600" height="636" loading="lazy"><figcaption class="m-badge">Strength</figcaption></figure>
+      <div class="ds-tile ds-tile--mark" aria-hidden="true" data-site-box="disciplines-tile" style="--disciplines-tilt: 5"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></div>
+      <figure class="ds-tile ds-tile--run" data-site-box="disciplines-tile" style="--disciplines-tilt: -3"><img src="https://images.unsplash.com/photo-1759674861540-afed9f86f94a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8cnVubmVyJTIwbW90aW9uJTIwYmx1cnxlbnwxfDF8fHwxNzkxMjMyMTU5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=520&amp;q=60" alt="Runners in a race, blurred by their speed" width="900" height="1350" loading="lazy"><figcaption class="m-badge">Running</figcaption></figure>
       <div class="ds-copy">
         <p class="m-text">Run, ride, swim, court, strength. The sport changes; the questions don't: where your threshold sits, what limits it and what moves it fastest.</p>
         <p class="m-text">Mixed weeks are welcome. One engine profile serves every sport you train.</p>
       </div>
-      <figure class="ds-tile ds-tile--ride" data-8b-box="disciplines-tile" style="--disciplines-tilt: 9"><img src="https://images.unsplash.com/photo-1715900677967-fb67cee16359?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Y3ljbGlzdCUyMG1vdGlvbiUyMGJsdXJ8ZW58MXwxfHx8MTc5MTIzMjE1OXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=380&amp;q=60" alt="A cyclist riding fast along a blurred path" width="600" height="750" loading="lazy"><figcaption class="m-badge">Cycling</figcaption></figure>
-      <figure class="ds-tile ds-tile--swim" data-8b-box="disciplines-tile" style="--disciplines-tilt: -6"><img src="https://images.unsplash.com/photo-1461567933755-6c82be2197da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8c3dpbW1lciUyMHVuZGVyd2F0ZXIlMjBibHVlfGVufDF8MHx8fDE3OTEyMzIxODN8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="A swimmer gliding underwater along a pool lane" width="900" height="506" loading="lazy"><figcaption class="m-badge">Swimming</figcaption></figure>
-      <figure class="ds-tile ds-tile--kit" data-8b-box="disciplines-tile" style="--disciplines-tilt: 3"><img src="https://images.unsplash.com/photo-1591700151209-540626cf808c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d2hpdGUlMjBydW5uaW5nJTIwc2hvZSUyMG1pbmltYWx8ZW58MXwyfHx8MTc5MTIzMjE4NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="White sneakers stepping across a pale floor" width="500" height="469" loading="lazy"><figcaption class="m-badge">Gait fitting</figcaption></figure>
-      <figure class="ds-tile ds-tile--court" data-8b-box="disciplines-tile" style="--disciplines-tilt: -10"><img src="https://images.unsplash.com/photo-1714841197541-aa64d90cb6a8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8dGVubmlzJTIwcGxheWVyJTIwc2VydmV8ZW58MXwxfHx8MTc5MTIzMjIyNXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=520&amp;q=60" alt="A tennis player swinging on a blue and green court" width="900" height="1013" loading="lazy"><figcaption class="m-badge">Court sports</figcaption></figure>
-      <a class="ds-tile ds-tile--link" href="#week" data-8b-box="disciplines-tile" style="--disciplines-tilt: 6"><svg aria-hidden="true" viewBox="0 0 52 52"><circle cx="26" cy="26" r="25"/><path d="M18 26h16M28 20l6 6-6 6"/></svg><span class="m-text-4">See a training week</span></a>
+      <figure class="ds-tile ds-tile--ride" data-site-box="disciplines-tile" style="--disciplines-tilt: 9"><img src="https://images.unsplash.com/photo-1715900677967-fb67cee16359?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Y3ljbGlzdCUyMG1vdGlvbiUyMGJsdXJ8ZW58MXwxfHx8MTc5MTIzMjE1OXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=380&amp;q=60" alt="A cyclist riding fast along a blurred path" width="600" height="750" loading="lazy"><figcaption class="m-badge">Cycling</figcaption></figure>
+      <figure class="ds-tile ds-tile--swim" data-site-box="disciplines-tile" style="--disciplines-tilt: -6"><img src="https://images.unsplash.com/photo-1461567933755-6c82be2197da?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8c3dpbW1lciUyMHVuZGVyd2F0ZXIlMjBibHVlfGVufDF8MHx8fDE3OTEyMzIxODN8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=560&amp;q=60" alt="A swimmer gliding underwater along a pool lane" width="900" height="506" loading="lazy"><figcaption class="m-badge">Swimming</figcaption></figure>
+      <figure class="ds-tile ds-tile--kit" data-site-box="disciplines-tile" style="--disciplines-tilt: 3"><img src="https://images.unsplash.com/photo-1591700151209-540626cf808c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d2hpdGUlMjBydW5uaW5nJTIwc2hvZSUyMG1pbmltYWx8ZW58MXwyfHx8MTc5MTIzMjE4NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="White sneakers stepping across a pale floor" width="500" height="469" loading="lazy"><figcaption class="m-badge">Gait fitting</figcaption></figure>
+      <figure class="ds-tile ds-tile--court" data-site-box="disciplines-tile" style="--disciplines-tilt: -10"><img src="https://images.unsplash.com/photo-1714841197541-aa64d90cb6a8?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8dGVubmlzJTIwcGxheWVyJTIwc2VydmV8ZW58MXwxfHx8MTc5MTIzMjIyNXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=520&amp;q=60" alt="A tennis player swinging on a blue and green court" width="900" height="1013" loading="lazy"><figcaption class="m-badge">Court sports</figcaption></figure>
+      <a class="ds-tile ds-tile--link" href="#week" data-site-box="disciplines-tile" style="--disciplines-tilt: 6"><svg aria-hidden="true" viewBox="0 0 52 52"><circle cx="26" cy="26" r="25"/><path d="M18 26h16M28 20l6 6-6 6"/></svg><span class="m-text-4">See a training week</span></a>
       <p class="ds-note m-text-6">Bring the sport you love. We bring the lab, the plan and a coach who has raced it.</p>
     </div>
   </div>
 </section>
 
 <!-- coaches: four coach portraits of different heights with names and roles -->
-<section id="coaches" class="l-sec" data-8b-section="coaches" aria-labelledby="coaches-title">
+<section id="coaches" class="l-sec" data-site-section="coaches" aria-labelledby="coaches-title">
   <div class="co-slide m-slide-3">
-    <svg class="co-ring" data-8b-motion="orbit" viewBox="0 0 400 400" aria-hidden="true" data-8b-items><circle cx="200" cy="200" r="199" pathLength="1"/><circle cx="200" cy="200" r="140" pathLength="1"/></svg>
+    <svg class="co-ring" data-site-motion="orbit" viewBox="0 0 400 400" aria-hidden="true" data-site-items><circle cx="200" cy="200" r="199" pathLength="1"/><circle cx="200" cy="200" r="140" pathLength="1"/></svg>
     <div class="co-head">
-      <h2 class="m-text-3" id="coaches-title" data-8b-motion="streak">Coached by people who still race</h2>
+      <h2 class="m-text-3" id="coaches-title" data-site-motion="streak">Coached by people who still race</h2>
       <p class="m-text-5">Every coach holds a sport-science degree and a current race licence. You keep the same coach from the first test to the last retest.</p>
     </div>
-    <ul class="co-list" data-8b-items>
-      <li class="co-person"><figure><div class="co-photo"><img data-8b-motion="focus" data-8b-enter="85%" src="https://images.unsplash.com/photo-1764854562264-aeb31b72ac3f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8YXRobGV0ZSUyMHBvcnRyYWl0JTIwc3R1ZGlvJTIwZGFya3xlbnwxfDF8fHwxNzkxMjMyMTgzfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=270&amp;q=60" alt="Portrait of coach Daniel Okafor with his arms crossed" width="600" height="750" loading="lazy"></div><figcaption><strong class="m-text-6">Daniel Okafor</strong><span class="m-text-4">Head coach · running and triathlon</span></figcaption></figure></li>
-      <li class="co-person"><figure><div class="co-photo"><img data-8b-motion="focus" data-8b-enter="85%" src="https://images.unsplash.com/photo-1788500657746-62783573819c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8YXRobGV0ZSUyMHBvcnRyYWl0JTIwc3R1ZGlvJTIwZGFya3xlbnwxfDF8fHwxNzkxMjMyMTgzfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=260&amp;q=60" alt="Portrait of coach Maya Ferreira looking over her shoulder" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Maya Ferreira</strong><span class="m-text-4">Court sports and strength</span></figcaption></figure></li>
-      <li class="co-person"><figure><div class="co-photo"><img data-8b-motion="focus" data-8b-enter="85%" src="https://images.unsplash.com/photo-1674736384543-9842d8ac7484?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8c3BvcnRzbWFuJTIwcG9ydHJhaXQlMjBibGFjayUyMGJhY2tncm91bmQlMjB0LXNoaXJ0fGVufDF8MXx8fDE3OTEyNzI1NDJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="Coach Tomas Lindqvist in profile, smiling, in a dark studio" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Tomas Lindqvist</strong><span class="m-text-4">Lab lead · cycling</span></figcaption></figure></li>
-      <li class="co-person"><figure><div class="co-photo"><img data-8b-motion="focus" data-8b-enter="85%" src="https://images.unsplash.com/photo-1726195221849-b92352fcc89e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZmVtYWxlJTIwYXRobGV0ZSUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTEyMzIyMjV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="Coach Ines Varga stretching before a session" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Ines Varga</strong><span class="m-text-4">Swimming and mobility</span></figcaption></figure></li>
+    <ul class="co-list" data-site-items>
+      <li class="co-person"><figure><div class="co-photo"><img data-site-motion="focus" data-site-enter="85%" src="https://images.unsplash.com/photo-1764854562264-aeb31b72ac3f?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8YXRobGV0ZSUyMHBvcnRyYWl0JTIwc3R1ZGlvJTIwZGFya3xlbnwxfDF8fHwxNzkxMjMyMTgzfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=270&amp;q=60" alt="Portrait of coach Daniel Okafor with his arms crossed" width="600" height="750" loading="lazy"></div><figcaption><strong class="m-text-6">Daniel Okafor</strong><span class="m-text-4">Head coach · running and triathlon</span></figcaption></figure></li>
+      <li class="co-person"><figure><div class="co-photo"><img data-site-motion="focus" data-site-enter="85%" src="https://images.unsplash.com/photo-1788500657746-62783573819c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8YXRobGV0ZSUyMHBvcnRyYWl0JTIwc3R1ZGlvJTIwZGFya3xlbnwxfDF8fHwxNzkxMjMyMTgzfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=260&amp;q=60" alt="Portrait of coach Maya Ferreira looking over her shoulder" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Maya Ferreira</strong><span class="m-text-4">Court sports and strength</span></figcaption></figure></li>
+      <li class="co-person"><figure><div class="co-photo"><img data-site-motion="focus" data-site-enter="85%" src="https://images.unsplash.com/photo-1674736384543-9842d8ac7484?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8c3BvcnRzbWFuJTIwcG9ydHJhaXQlMjBibGFjayUyMGJhY2tncm91bmQlMjB0LXNoaXJ0fGVufDF8MXx8fDE3OTEyNzI1NDJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="Coach Tomas Lindqvist in profile, smiling, in a dark studio" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Tomas Lindqvist</strong><span class="m-text-4">Lab lead · cycling</span></figcaption></figure></li>
+      <li class="co-person"><figure><div class="co-photo"><img data-site-motion="focus" data-site-enter="85%" src="https://images.unsplash.com/photo-1726195221849-b92352fcc89e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZmVtYWxlJTIwYXRobGV0ZSUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTEyMzIyMjV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=250&amp;q=60" alt="Coach Ines Varga stretching before a session" width="600" height="900" loading="lazy"></div><figcaption><strong class="m-text-6">Ines Varga</strong><span class="m-text-4">Swimming and mobility</span></figcaption></figure></li>
     </ul>
   </div>
 </section>
 
 <!-- lab: a feature block: text on the left, a round photo ringed by four labelled measures on the right (demo: test lab, VO₂ max, threshold) (animation: scene:lab) -->
-<section id="lab" class="l-sec" data-8b-section="lab" aria-labelledby="lab-title">
+<section id="lab" class="l-sec" data-site-section="lab" aria-labelledby="lab-title">
   <div class="lb-slide m-slide-2">
     <div class="lb-text">
       <h2 class="m-text-3" id="lab-title">What the lab sees</h2>
@@ -986,7 +979,7 @@ html {
     <div class="lb-stage">
       <div class="lb-lens"><img src="https://images.unsplash.com/photo-1638183395699-2c0db5b6afbb?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dHJlYWRtaWxsJTIwcnVubmluZyUyMHRlc3QlMjBsYWJ8ZW58MXwwfHx8MTc5MTIzMjE4NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=590&amp;q=60" alt="An athlete running on a treadmill in a bright test lab" width="900" height="600" loading="lazy"></div>
       <svg class="lb-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.5" pathLength="1"/></svg>
-      <ul class="lb-notes" data-8b-items data-8b-fixed="4">
+      <ul class="lb-notes" data-site-items data-site-fixed="4">
         <li class="lb-note" style="--a:-38deg"><strong class="m-text-6">VO₂ max</strong><span class="m-text-4">The ceiling of your engine</span></li>
         <li class="lb-note" style="--a:38deg"><strong class="m-text-6">Threshold</strong><span class="m-text-4">The pace you can hold for an hour</span></li>
         <li class="lb-note" style="--a:142deg"><strong class="m-text-6">Gait and stroke</strong><span class="m-text-4">Video, frame by frame</span></li>
@@ -997,14 +990,14 @@ html {
 </section>
 
 <!-- week: weekly schedule: seven day cards in a row that runs sideways as you scroll, with a progress line (animation: scene:week) -->
-<section id="week" class="l-sec" data-8b-section="week" aria-labelledby="week-title">
+<section id="week" class="l-sec" data-site-section="week" aria-labelledby="week-title">
   <div class="wk-stage">
     <div class="wk-head">
-      <h2 class="m-text-3" id="week-title" data-8b-motion="streak">A week at Arcline</h2>
+      <h2 class="m-text-3" id="week-title" data-site-motion="streak">A week at Arcline</h2>
       <p class="m-text-5">Sessions run before work and after it, so training fits a life instead of replacing it. Most members mix three sports in one week.</p>
     </div>
-    <div class="wk-view" data-8b-box="week-view@section">
-      <ol class="wk-track" data-8b-items data-8b-box="week-track@section">
+    <div class="wk-view" data-site-box="week-view@section">
+      <ol class="wk-track" data-site-items data-site-box="week-track@section">
         <li class="wk-day m-slide"><h3 class="m-text-6">Monday</h3><p class="m-text-5">Retest and easy spin</p><p class="m-text wk-time">06:30 · Lab and bike room</p><p class="m-text">A short read of last week's data with your coach, then forty easy minutes.</p><div class="wk-photo"><img src="https://images.unsplash.com/photo-1637714409323-d5e6e9731252?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8dHJlYWRtaWxsJTIwcnVubmluZyUyMHRlc3QlMjBsYWJ8ZW58MXwwfHx8MTc5MTIzMjE4NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="An athlete walking on a treadmill in a white studio" width="600" height="400" loading="lazy"></div></li>
         <li class="wk-day m-slide"><h3 class="m-text-6">Tuesday</h3><p class="m-text-5">Track intervals</p><p class="m-text wk-time">06:30 · Outdoor track</p><p class="m-text">Threshold repeats paced from your lab numbers, in groups of four.</p><div class="wk-photo"><img src="https://images.unsplash.com/photo-1744706908605-ac30eb45f98c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cnVubmVyJTIwbW90aW9uJTIwYmx1cnxlbnwxfDF8fHwxNzkxMjMyMTU5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="A runner in motion against a blurred street" width="600" height="400" loading="lazy"></div></li>
         <li class="wk-day m-slide"><h3 class="m-text-6">Wednesday</h3><p class="m-text-5">Strength and mobility</p><p class="m-text wk-time">18:00 · Gym floor</p><p class="m-text">Heavy, short and technical: the lifts that protect a season, coached rep by rep.</p><div class="wk-photo"><img src="https://images.unsplash.com/photo-1706029831405-619b27e3260c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8ZGVhZGxpZnQlMjBiYXJiZWxsfGVufDF8MHx8fDE3OTEyNzM3NDZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=420&amp;q=60" alt="An athlete setting up a deadlift, hands on the bar and feet under it" width="600" height="400" loading="lazy"></div></li>
@@ -1019,14 +1012,14 @@ html {
 </section>
 
 <!-- stories: testimonials: one large quote with a round portrait in its first line and two short quotes -->
-<section id="stories" class="l-sec" data-8b-section="stories" aria-labelledby="stories-title">
+<section id="stories" class="l-sec" data-site-section="stories" aria-labelledby="stories-title">
   <div class="st-slide m-slide-3">
     <h2 class="st-label m-text-6" id="stories-title">Members, retested</h2>
     <figure class="st-main">
-      <blockquote data-8b-motion="streak" data-from="left"><p class="m-text-7"><img class="st-chip m-chip" data-8b-motion="focus" data-8b-enter="85%" src="https://images.unsplash.com/photo-1726195222148-fc8a7e7f37fa?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZmVtYWxlJTIwYXRobGV0ZSUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTEyMzIyMjV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=60&amp;h=60&amp;q=60" alt="Portrait of member Lena Brandt on a running track" width="240" height="240" loading="lazy">“I stopped adding hours and started reading my numbers. Twelve weeks later I ran my half nine minutes faster, on less mileage.”</p></blockquote>
+      <blockquote data-site-motion="streak" data-from="left"><p class="m-text-7"><img class="st-chip m-chip" data-site-motion="focus" data-site-enter="85%" src="https://images.unsplash.com/photo-1726195222148-fc8a7e7f37fa?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8ZmVtYWxlJTIwYXRobGV0ZSUyMHBvcnRyYWl0fGVufDF8MXx8fDE3OTEyMzIyMjV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=60&amp;h=60&amp;q=60" alt="Portrait of member Lena Brandt on a running track" width="240" height="240" loading="lazy">“I stopped adding hours and started reading my numbers. Twelve weeks later I ran my half nine minutes faster, on less mileage.”</p></blockquote>
       <figcaption class="m-text-4">Lena Brandt · half marathon, 1:41 to 1:32</figcaption>
     </figure>
-    <ul class="st-notes" data-8b-items data-8b-motion="rise" data-8b-enter="86%">
+    <ul class="st-notes" data-site-items data-site-motion="rise" data-site-enter="86%">
       <li><p class="m-text">“The gait video found in ten minutes what three seasons of sore shins never told me: my left foot.”</p><p class="m-text-4">Samir Haddad · trail runner</p></li>
       <li><p class="m-text">“The strength block alone put real pace on my serve. My doubles partner noticed before I did.”</p><p class="m-text-4">Julia Moretti · club tennis</p></li>
     </ul>
@@ -1034,12 +1027,12 @@ html {
 </section>
 
 <!-- recovery: a stepped heading, a lead and four services in two columns, beside a window of sky over calm water (demo: recovery suite) (animation: scene:recovery) -->
-<section id="recovery" class="l-sec" data-8b-section="recovery" aria-labelledby="recovery-title">
+<section id="recovery" class="l-sec" data-site-section="recovery" aria-labelledby="recovery-title">
   <div class="rc-slide m-slide">
     <div class="rc-text">
       <h2 class="m-text-3" id="recovery-title"><span class="rc-row">Recovery</span> <span class="rc-row">is part of</span> <span class="rc-row">the rep</span></h2>
       <p class="m-text-5">Adaptation happens after the session. The recovery suite is open to every member, and your coach books it into your week like any interval.</p>
-      <ul class="rc-list" data-8b-items>
+      <ul class="rc-list" data-site-items>
         <li><strong class="m-text-6">Cold plunge</strong><span class="m-text">Four degrees, three minutes, after the hard days.</span></li>
         <li><strong class="m-text-6">Sauna</strong><span class="m-text">Heat blocks before races in warm weather.</span></li>
         <li><strong class="m-text-6">Physio</strong><span class="m-text">Weekly slots, booked by your coach before a niggle becomes an injury.</span></li>
@@ -1054,14 +1047,14 @@ html {
 </section>
 
 <!-- membership: pricing: three plans in ruled columns, the middle one highlighted -->
-<section id="membership" class="l-sec" data-8b-section="membership" aria-labelledby="membership-title">
+<section id="membership" class="l-sec" data-site-section="membership" aria-labelledby="membership-title">
   <div class="mb-slide m-slide">
-    <svg class="mb-ring" data-8b-motion="orbit" viewBox="0 0 400 400" aria-hidden="true" data-8b-items><circle cx="200" cy="200" r="199" pathLength="1"/><circle cx="200" cy="200" r="150" pathLength="1"/></svg>
+    <svg class="mb-ring" data-site-motion="orbit" viewBox="0 0 400 400" aria-hidden="true" data-site-items><circle cx="200" cy="200" r="199" pathLength="1"/><circle cx="200" cy="200" r="150" pathLength="1"/></svg>
     <div class="mb-head">
-      <h2 class="m-text-3" id="membership-title" data-8b-motion="streak">Membership</h2>
+      <h2 class="m-text-3" id="membership-title" data-site-motion="streak">Membership</h2>
       <p class="m-text-5">Every plan includes the entry test. Billed monthly, no joining fee, pause any time for injury or travel.</p>
     </div>
-    <div class="mb-plans" data-8b-items data-8b-motion="rise" data-8b-enter="86%">
+    <div class="mb-plans" data-site-items data-site-motion="rise" data-site-enter="86%">
       <article class="mb-plan">
         <h3 class="m-text-6">Base</h3>
         <p class="mb-price"><strong class="m-text-3">€89</strong><span class="m-text-4">a month</span></p>
@@ -1088,15 +1081,15 @@ html {
 </section>
 
 <!-- faq: questions and answers (native <details>) beside a rail with a rolling ball (animation: scene:faq) -->
-<section id="faq" class="l-sec" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" class="l-sec" data-site-section="faq" aria-labelledby="faq-title">
   <div class="fq-slide m-slide-3">
     <div class="fq-head">
       <h2 class="m-text-3" id="faq-title">Before your first test</h2>
       <p class="m-text">Still unsure? Call the club and a coach will answer, usually the one you'll train with.</p>
     </div>
     <div class="fq-body">
-      <div class="fq-rail" aria-hidden="true" data-8b-box="faq-rail@section"><span class="fq-ball m-orb" data-8b-box="faq-ball@section"></span></div>
-      <div class="fq-list" data-8b-items>
+      <div class="fq-rail" aria-hidden="true" data-site-box="faq-rail@section"><span class="fq-ball m-orb" data-site-box="faq-ball@section"></span></div>
+      <div class="fq-list" data-site-items>
         <details class="fq-item"><summary class="m-text-6">Do I need to be fit already?</summary><p class="m-text">No. The first test sets your starting point, whatever it is. Most members start from three sessions a week or fewer.</p></details>
         <details class="fq-item"><summary class="m-text-6">What happens in the lab test?</summary><p class="m-text">Two hours: a short interview, a ramp test on a treadmill, bike or in the flume with breath gas and lactate readings, a gait or stroke video and a strength screen. You leave with a report the same day.</p></details>
         <details class="fq-item"><summary class="m-text-6">Can I train for more than one sport?</summary><p class="m-text">Yes. Plans are built from one engine profile, so a runner who also plays tennis gets one week that serves both.</p></details>
@@ -1109,20 +1102,20 @@ html {
 </section>
 
 <!-- contact: booking: a heading on a line across the slide, address, hours, phone, email and a short form (placeholders) (animation: scene:contact) -->
-<section id="contact" class="l-sec" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" class="l-sec" data-site-section="contact" aria-labelledby="contact-title">
   <div class="ct-slide m-slide">
-    <div class="ct-run" data-8b-box="contact-run@section">
-      <h2 class="ct-title m-text-3" id="contact-title" data-8b-box="contact-title@section">Book your first test</h2>
+    <div class="ct-run" data-site-box="contact-run@section">
+      <h2 class="ct-title m-text-3" id="contact-title" data-site-box="contact-title@section">Book your first test</h2>
       <div class="ct-line" aria-hidden="true"></div>
     </div>
     <div class="ct-grid">
       <dl class="ct-info">
         <div><dt class="m-text-4">Club and lab</dt><dd class="m-text-6">Harbour Street 1, 1000 Copenhagen</dd></div>
         <div><dt class="m-text-4">Hours</dt><dd class="m-text">Mon–Fri 06:00–21:00<br>Sat–Sun 07:00–15:00</dd></div>
-        <div><dt class="m-text-4">Phone</dt><dd><a data-8b-placeholder="phone" class="m-link" href="tel:+4500000000">+45 00 00 00 00</a></dd></div>
-        <div><dt class="m-text-4">Email</dt><dd><a data-8b-placeholder="email" class="m-link" href="mailto:lab@arcline.example">lab@arcline.example</a></dd></div>
+        <div><dt class="m-text-4">Phone</dt><dd><a data-site-placeholder="phone" class="m-link" href="tel:+4500000000">+45 00 00 00 00</a></dd></div>
+        <div><dt class="m-text-4">Email</dt><dd><a data-site-placeholder="email" class="m-link" href="mailto:lab@arcline.example">lab@arcline.example</a></dd></div>
       </dl>
-      <form data-8b-placeholder="form" class="ct-form" action="#" method="post" data-8b-motion="rise" data-8b-enter="86%" data-8b-items>
+      <form data-site-placeholder="form" class="ct-form" action="#" method="post" data-site-motion="rise" data-site-enter="86%" data-site-items>
         <label class="m-field"><span class="m-field__label">Name</span><input name="name" type="text" autocomplete="name" required></label>
         <label class="m-field"><span class="m-field__label">Email</span><input name="email" type="email" autocomplete="email" required></label>
         <label class="m-field ct-wide"><span class="m-field__label">Main sport</span><select name="sport"><option>Running</option><option>Cycling</option><option>Swimming</option><option>Court sports</option><option>Strength</option><option>More than one</option></select></label>
@@ -1136,38 +1129,38 @@ html {
   </div>
 </section>
 </main>
-<!-- footer: width-filling wordmark, a line about the club, links, socials, copyright and the Design: 8B credit -->
-<footer id="footer" data-8b-section="footer">
+
+<footer id="footer" data-site-section="footer">
   <div class="ft-slide m-slide-2">
-    <p class="ft-word m-text-2" style="--len:8" data-8b-motion="streak" data-from="left">arcline<sup>®</sup></p>
+    <p class="ft-word m-text-2" style="--len:8" data-site-motion="streak" data-from="left">arcline<sup>®</sup></p>
     <div class="ft-cols">
       <p class="m-text">Measured training for run, ride, swim, court and strength. Club and lab on the harbour in Copenhagen.</p>
       <nav aria-label="Footer">
-        <ul data-8b-items>
+        <ul data-site-items>
           <li><a class="m-link" href="#method">Method</a></li>
           <li><a class="m-link" href="#lab">Lab</a></li>
           <li><a class="m-link" href="#week">Week</a></li>
           <li><a class="m-link" href="#membership">Membership</a></li>
         </ul>
       </nav>
-      <ul data-8b-items>
-        <li><a data-8b-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li>
-        <li><a data-8b-placeholder="social" class="m-link" href="https://www.strava.com/">Strava club</a></li>
-        <li><a data-8b-placeholder="social" class="m-link" href="https://www.youtube.com/">YouTube</a></li>
+      <ul data-site-items>
+        <li><a data-site-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li>
+        <li><a data-site-placeholder="social" class="m-link" href="https://www.strava.com/">Strava club</a></li>
+        <li><a data-site-placeholder="social" class="m-link" href="https://www.youtube.com/">YouTube</a></li>
       </ul>
-      <p class="ft-legal m-text-4">© 2026 Arcline Performance Club · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+      <p class="ft-legal m-text-4">© 2026 Arcline Performance Club</p>
     </div>
   </div>
 </footer>
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1182,17 +1175,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1210,15 +1203,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1258,8 +1251,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1271,11 +1264,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1322,22 +1315,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1348,10 +1341,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1360,14 +1353,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
